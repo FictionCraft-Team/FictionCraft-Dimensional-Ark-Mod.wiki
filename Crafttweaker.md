@@ -1,1 +1,0 @@
-This mod has crafttweaker support but some of them are still untested.
