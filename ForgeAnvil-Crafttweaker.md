@@ -1,6 +1,6 @@
 The forge anvil has 6 different possible methods you can use.
 
-the package is `mods.dautils.utils.ForgeAnvil`
+the package is `mods.dautils.ForgeAnvil`
 
 `ForgeAnvil.addRecipe(IItemStack itemInput1, IItemStack itemInput2, IItemStack itemInput3, IItemStack itemInput4, IItemStack itemOutput)`
 It creates a forge anvil hammering recipe with default of 5 hammers.
